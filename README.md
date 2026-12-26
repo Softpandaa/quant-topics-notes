@@ -1,6 +1,6 @@
 # Quant Topics Notes
 
-Research-level notes on 24 topics in financial econometrics, statistics and machine learning in finance, written from the research literature. Each note can be read alone, contains proofs of its main results and ends with open problems. The course-level notes are in [Quant Notes](https://github.com/Softpandaa/quant-notes).
+Research-level notes on topics in financial econometrics, statistics and machine learning in finance, written from the research literature. 
 
 ## Notes
 
